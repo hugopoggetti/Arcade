@@ -239,9 +239,9 @@ void MineSweeper::openCell(Position pos)
                     _bestScore = _score;
                 reset(1);
             }
+            if (!_gameOver)
+                _score += _cels[(int)pos.getX()][(int)pos.getY()]->getMineAround() + 1;
         }
-        if (!_gameOver)
-            _score += _cels[(int)pos.getX()][(int)pos.getY()]->getMineAround() + 1;
     }
 }
 
