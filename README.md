@@ -1,12 +1,12 @@
-# Arcade - A RETRO PLATFORMER 🎮
+# Arcade - A RETRO PLATFORMER
 
-# 📝 Description
+# Description
 
 Arcade is a retro gaming platform developed in C++. It allows users to select and play various games while keeping track of player scores.
 
 The project architecture is based on dynamically loaded libraries, ensuring flexibility in adding new games and graphical interfaces.
 
-# ✨ Key Features
+# Features
 
 Dynamic selection of graphical libraries and games.
 
@@ -16,11 +16,11 @@ Compatibility with multiple graphical libraries and game engines.
 
 Extendability: Implement new games and graphical interfaces via dynamic libraries.
 
-## 📚 Documentation
+## Documentation
 
 [Open the Documentation](https://hugopoggetti.github.io/Arcade/doc/html/index.html)
 
-## 🎮 Controls
+## Controls
 
 Use the following keys to interact with the Arcade platform:
 
@@ -30,7 +30,7 @@ Use the following keys to interact with the Arcade platform:
 - `M` : Return to the main menu  
 - `P` / `O` : Change the graphical library  
 
-## 🖼️ Screenshots
+## Screenshots
 
 A preview of the user interface:
 
@@ -48,9 +48,9 @@ A preview of the user interface:
 
 *Example of a launched game using a selected graphic interface*
 
-## 🛠️ Installation & Usage
+## compile & usage
 
-# 📦 Compilation
+### compile
 
 ```
 mkdir -p ./build/ && cd ./build/
@@ -59,11 +59,12 @@ cmake --build ./
 ```
 or 
 ```
-./build.sh
+make
 ```
 
-# 🧹 Clean 
+### usage
 
-```
-./clean.sh
+```bash
+./arcade <graphical_lib.so> 
+./arcade lib/arcade_sfml.so
 ```
